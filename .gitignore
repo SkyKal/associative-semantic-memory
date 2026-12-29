@@ -27,3 +27,6 @@ results/
 
 # Local data audit
 reports/na_marker_audit.csv
+
+#Agents context
+AGENTS.md

@@ -1,0 +1,318 @@
+{
+  "missingness_patterns_all_r100": {
+    "total_rows": 1228200,
+    "pattern_counts_R1R2R3": {
+      "000": 31019,
+      "010": 15,
+      "011": 10,
+      "100": 48692,
+      "101": 2,
+      "110": 90327,
+      "111": 1058135
+    },
+    "pattern_rates_R1R2R3": {
+      "000": 0.025256,
+      "010": 1.2e-05,
+      "011": 8e-06,
+      "100": 0.039645,
+      "101": 2e-06,
+      "110": 0.073544,
+      "111": 0.861533
+    },
+    "non_monotonic_rows": 27
+  },
+  "complete_join_and_na_subtypes": {
+    "r100_rows": 1228200,
+    "r100_unique_ids": 1228200,
+    "complete_rows": 1356362,
+    "complete_unique_ids": 1356362,
+    "complete_duplicate_ids": 0,
+    "matched_rows_by_id": 1228200,
+    "match_rate": 1.0,
+    "matched_participantID_exact": 1228200,
+    "matched_cue_exact": 1218707,
+    "response_agreement_on_matched": {
+      "R1": {
+        "exact_matches": 1197156,
+        "mismatches": 31044
+      },
+      "R2": {
+        "exact_matches": 1147855,
+        "mismatches": 80345
+      },
+      "R3": {
+        "exact_matches": 1058147,
+        "mismatches": 170053
+      }
+    },
+    "na_subtypes_on_matched": {
+      "R1": {
+        "total_missing_matched": 31044,
+        "unknown_word": 30883,
+        "no_more_responses": 0,
+        "other_raw_values": 161,
+        "top_10_raw_lowercase": {
+          "unknown word": 30883,
+          "unknown": 47,
+          "no responce": 18,
+          "...": 14,
+          "no association": 10,
+          "no resp": 5,
+          "no answer": 5,
+          "no word": 5,
+          "no idea": 5,
+          "\u4e0d\u8a8d\u8b58": 4
+        }
+      },
+      "R2": {
+        "total_missing_matched": 79713,
+        "unknown_word": 30884,
+        "no_more_responses": 48480,
+        "other_raw_values": 349,
+        "top_10_raw_lowercase": {
+          "no more responses": 48480,
+          "unknown word": 30884,
+          "no responce": 74,
+          "-": 23,
+          "no association": 18,
+          "...": 13,
+          "no resp": 12,
+          "no answer": 11,
+          "*": 11,
+          "no word": 10
+        }
+      },
+      "R3": {
+        "total_missing_matched": 170053,
+        "unknown_word": 30885,
+        "no_more_responses": 136881,
+        "other_raw_values": 2287,
+        "top_10_raw_lowercase": {
+          "no more responses": 136881,
+          "unknown word": 30885,
+          "no responce": 228,
+          "no": 87,
+          "no answer": 59,
+          "-": 57,
+          "no association": 46,
+          "?": 31,
+          "no resp": 28,
+          "n/r": 24
+        }
+      }
+    }
+  },
+  "demographics_in_r100": {
+    "total_rows": 1228200,
+    "unique_participants": 83864,
+    "row_non_missing_rate": {
+      "age": 1.0,
+      "gender": 1.0,
+      "nativeLanguage": 1.0,
+      "country": 0.996188,
+      "education": 0.436486
+    },
+    "participant_non_missing_rate": {
+      "age": 1.0,
+      "gender": 1.0,
+      "nativeLanguage": 1.0,
+      "country": 0.996005,
+      "education": 0.38857
+    },
+    "top_participant_values": {
+      "age": {
+        "21": 3360,
+        "22": 3242,
+        "23": 3234,
+        "20": 3185,
+        "24": 3165,
+        "25": 3037
+      },
+      "gender": {
+        "Fe": 51808,
+        "Ma": 31780,
+        "X": 276
+      },
+      "nativeLanguage": {
+        "United States": 42947,
+        "United Kingdom": 10805,
+        "Canada": 9079,
+        "Australia": 4362,
+        "Other_Foreign": 2750,
+        "German": 1387
+      },
+      "country": {
+        "United States": 45161,
+        "United Kingdom": 10606,
+        "Canada": 6423,
+        "Australia": 4852,
+        "Germany": 1292,
+        "Belgium": 1048
+      },
+      "education": {
+        "4": 14356,
+        "5": 12228,
+        "3": 5781,
+        "2": 192,
+        "1": 30
+      }
+    }
+  },
+  "train_repetitions": {
+    "R1_eq_cue": {
+      "eligible_rows": 838272,
+      "exact_count": 530,
+      "exact_rate": 0.000632,
+      "casefolded_count": 549,
+      "casefolded_rate": 0.000655
+    },
+    "R2_eq_cue": {
+      "eligible_rows": 803971,
+      "exact_count": 266,
+      "exact_rate": 0.000331,
+      "casefolded_count": 283,
+      "casefolded_rate": 0.000352
+    },
+    "R3_eq_cue": {
+      "eligible_rows": 740773,
+      "exact_count": 261,
+      "exact_rate": 0.000352,
+      "casefolded_count": 269,
+      "casefolded_rate": 0.000363
+    },
+    "R2_eq_R1": {
+      "eligible_rows": 803971,
+      "exact_count": 145,
+      "exact_rate": 0.00018,
+      "casefolded_count": 151,
+      "casefolded_rate": 0.000188
+    },
+    "R3_eq_R1": {
+      "eligible_rows": 740773,
+      "exact_count": 365,
+      "exact_rate": 0.000493,
+      "casefolded_count": 366,
+      "casefolded_rate": 0.000494
+    },
+    "R3_eq_R2": {
+      "eligible_rows": 740773,
+      "exact_count": 0,
+      "exact_rate": 0.0,
+      "casefolded_count": 3,
+      "casefolded_rate": 4e-06
+    },
+    "R3_in_R1_or_R2": {
+      "eligible_rows": 740773,
+      "exact_count": 365,
+      "exact_rate": 0.000493,
+      "casefolded_count": 369,
+      "casefolded_rate": 0.000498
+    }
+  },
+  "train_case_and_vocab_overlap": {
+    "n_unique_cues": 12282,
+    "n_cues_with_uppercase": 394,
+    "example_uppercase_cues": [
+      "Abel",
+      "Aboriginal",
+      "Adam",
+      "Advil",
+      "Africa",
+      "African",
+      "Alaska",
+      "Albert",
+      "Alpine",
+      "Alps",
+      "Alvin",
+      "Amazon",
+      "America",
+      "American",
+      "Americans"
+    ],
+    "n_cue_case_collisions": 0,
+    "example_cue_case_collisions": {},
+    "total_unique_train_response_types_R1R2R3": 109693,
+    "by_position": {
+      "R1": {
+        "valid_tokens": 838272,
+        "unique_types": 53791,
+        "tokens_with_uppercase": 34008,
+        "tokens_with_uppercase_rate": 0.040569,
+        "token_in_cue_vocab_exact_rate": 0.894523,
+        "token_in_cue_vocab_casefolded_rate": 0.896914,
+        "case_recovery_gain_tokens": 2004,
+        "type_in_cue_vocab_exact_rate": 0.225633,
+        "type_in_cue_vocab_casefolded_rate": 0.233998
+      },
+      "R2": {
+        "valid_tokens": 803995,
+        "unique_types": 62482,
+        "tokens_with_uppercase": 32593,
+        "tokens_with_uppercase_rate": 0.040539,
+        "token_in_cue_vocab_exact_rate": 0.866207,
+        "token_in_cue_vocab_casefolded_rate": 0.868718,
+        "case_recovery_gain_tokens": 2019,
+        "type_in_cue_vocab_exact_rate": 0.194392,
+        "type_in_cue_vocab_casefolded_rate": 0.203211
+      },
+      "R3": {
+        "valid_tokens": 740785,
+        "unique_types": 63448,
+        "tokens_with_uppercase": 28528,
+        "tokens_with_uppercase_rate": 0.03851,
+        "token_in_cue_vocab_exact_rate": 0.855019,
+        "token_in_cue_vocab_casefolded_rate": 0.857783,
+        "case_recovery_gain_tokens": 2048,
+        "type_in_cue_vocab_exact_rate": 0.191227,
+        "type_in_cue_vocab_casefolded_rate": 0.201047
+      }
+    }
+  },
+  "train_asymmetry": {
+    "min_count_1": {
+      "n_directed_cue_to_cue_edges": 306916,
+      "strictly_unidirectional_count": 255212,
+      "strictly_unidirectional_rate": 0.831537,
+      "pearson_r_fwd_vs_bwd": 0.21018,
+      "mean_abs_prob_diff": 0.036686,
+      "median_abs_log2_ratio_bidirectional": 1.106915
+    },
+    "min_count_3": {
+      "n_directed_cue_to_cue_edges": 60190,
+      "strictly_unidirectional_count": 38490,
+      "strictly_unidirectional_rate": 0.639475,
+      "pearson_r_fwd_vs_bwd": 0.14879,
+      "mean_abs_prob_diff": 0.105324,
+      "median_abs_log2_ratio_bidirectional": 1.657329
+    },
+    "min_count_5": {
+      "n_directed_cue_to_cue_edges": 32284,
+      "strictly_unidirectional_count": 18428,
+      "strictly_unidirectional_rate": 0.570809,
+      "pearson_r_fwd_vs_bwd": 0.127882,
+      "mean_abs_prob_diff": 0.150761,
+      "median_abs_log2_ratio_bidirectional": 2.039145
+    }
+  },
+  "train_stopping_and_entropy": {
+    "n_cues": 12282,
+    "stop_at_r2_given_r1_overall": 0.040919,
+    "stop_at_r3_given_r2_overall": 0.078607,
+    "cue_stop_at_r2_quantiles": {
+      "0.10": 0.0,
+      "0.25": 0.013889,
+      "0.50": 0.028986,
+      "0.75": 0.059701,
+      "0.90": 0.101449
+    },
+    "cue_stop_at_r3_given_r2_quantiles": {
+      "0.10": 0.026667,
+      "0.25": 0.044118,
+      "0.50": 0.072727,
+      "0.75": 0.108108,
+      "0.90": 0.146667
+    },
+    "pearson_r_r1_entropy_vs_stop_at_r2": 0.062522,
+    "pearson_r_r1_entropy_vs_stop_at_r3_given_r2": 0.069388
+  }
+}
